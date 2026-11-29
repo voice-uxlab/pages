@@ -633,5 +633,21 @@
   "React / TypeScript": "React / TypeScript",
   "OpenAI Realtime / WebRTC": "OpenAI Realtime / WebRTC",
   "Typecast": "Typecast",
-  "FastAPI / PostgreSQL": "FastAPI / PostgreSQL"
+  "FastAPI / PostgreSQL": "FastAPI / PostgreSQL",
+  "Eighth regular meetup: prototype review and final improvements": "8회차 정기 모임: 프로토타입 점검과 최종 개선",
+  "In-person meetup": "오프라인 모임",
+  "The final regular meetup reviewed the submitted Ten Minutes prototype and identified improvements to complete before the December 16 presentation event.": "마지막 정기 모임에서 심사용으로 제출한 Ten Minutes 프로토타입을 점검하고 12월 16일 결과 공유회 전 개선 과제를 도출함.",
+  "Submission and follow-up": "제출 및 후속 일정",
+  "Submission materials had been delivered. The team planned two online review sessions before the presentation event, with each member participating in at least one.": "심사용 자료 제출을 완료했으며 결과 공유회 전 온라인 점검 모임 2회를 통해 전원이 최소 1회 참여하도록 조율할 예정임.",
+  "Voice interaction tests": "음성 인터랙션 테스트",
+  "In noisy, multi-person testing, spoken card numbers were frequently misrecognized. The team considered confirming one card at a time or using a touchscreen carousel.": "다중 사용자 및 소음 환경에서 카드 번호 음성 인식 오류가 빈번하게 발생하여 한 장씩 확인하거나 터치 캐러셀을 활용하는 방식 검토.",
+  "Tests identified pauses between card readings, repeated opening phrases and overly generic interpretations. The team compared two implementations using the same prompt and discussed qualitative differences in speech and conversational flow.": "카드별 리딩 전환 중 멈춤, 첫 인사 반복, 일반적인 해석 위주의 응답을 확인함. 동일 프롬프트 기반 두 구현을 비교하고 음성 및 대화 흐름의 정성적 차이를 논의함.",
+  "Prioritize natural responses to silence, specific contextual examples and empathetic follow-up questions.": "침묵 시 자연스러운 대화 유도, 구체적 상황 예시 및 공감형 후속 질문을 우선 개선 과제로 선정함.",
+  "Reliability and privacy": "안정성 및 개인정보 보호",
+  "Review speech synthesis capacity and compliant handling of excess demand, including a queue or availability notice.": "음성 합성 용량 및 이용 조건을 검토하고 대기열 또는 이용 가능 여부 안내 방안을 논의함.",
+  "Check mobile login and consider pseudonymous user identifiers, account deletion requests and production logs that exclude consultation content and personal information.": "모바일 로그인 점검 및 가명 사용자 식별자, 회원 탈퇴 요청, 상담 내용과 개인정보를 제외한 운영 로그 방안을 검토함.",
+  "Project documentation": "프로젝트 문서화",
+  "Document design assets, scenarios and dialogue refinement in the repository, and maintain the bilingual activity archive.": "디자인 산출물, 시나리오 및 대화 문구 개선 내용을 저장소에 문서화하고 한영 활동 기록을 보완하기로 함.",
+  "Final regular meetup and improvement planning": "마지막 정기 모임 및 개선 계획",
+  "Review the submitted prototype and prioritize voice, card interaction, reliability and privacy improvements before the presentation event.": "제출한 프로토타입을 점검하고 결과 공유회 전 음성, 카드 인터랙션, 안정성 및 개인정보 보호 개선 과제를 선정함."
 }
