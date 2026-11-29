@@ -1008,7 +1008,7 @@
         "Make presentation materials and a demo",
         "Hold the results meeting. Do a presentation rehearsal."
       ],
-      "status": "in-progress",
+      "status": "completed",
       "records": [
         {
           "id": "submission-integration-review",
@@ -1066,6 +1066,54 @@
               ],
               "tables": [],
               "after": []
+            }
+          ]
+        },
+        {
+          "id": "meetup-08",
+          "title": "Eighth regular meetup: prototype review and final improvements",
+          "date": "2026-11-29",
+          "start_time": "14:00",
+          "end_time": "17:30",
+          "timezone": "Asia/Seoul",
+          "public_attendees": [],
+          "venue": "In-person meetup",
+          "summary": "The final regular meetup reviewed the submitted Ten Minutes prototype and identified improvements to complete before the December 16 presentation event.",
+          "agenda": [],
+          "contributions": [],
+          "decisions": [],
+          "next_steps": [],
+          "photos": [],
+          "artifacts": [],
+          "publication_reviewed": true,
+          "structured_report": true,
+          "sections": [
+            {
+              "title": "Submission and follow-up",
+              "items": [
+                "Submission materials had been delivered. The team planned two online review sessions before the presentation event, with each member participating in at least one."
+              ]
+            },
+            {
+              "title": "Voice interaction tests",
+              "items": [
+                "In noisy, multi-person testing, spoken card numbers were frequently misrecognized. The team considered confirming one card at a time or using a touchscreen carousel.",
+                "Tests identified pauses between card readings, repeated opening phrases and overly generic interpretations. The team compared two implementations using the same prompt and discussed qualitative differences in speech and conversational flow.",
+                "Prioritize natural responses to silence, specific contextual examples and empathetic follow-up questions."
+              ]
+            },
+            {
+              "title": "Reliability and privacy",
+              "items": [
+                "Review speech synthesis capacity and compliant handling of excess demand, including a queue or availability notice.",
+                "Check mobile login and consider pseudonymous user identifiers, account deletion requests and production logs that exclude consultation content and personal information."
+              ]
+            },
+            {
+              "title": "Project documentation",
+              "items": [
+                "Document design assets, scenarios and dialogue refinement in the repository, and maintain the bilingual activity archive."
+              ]
             }
           ]
         }
@@ -1826,6 +1874,12 @@
         "date": "2026-11-27",
         "title": "Submission build in review",
         "description": "Run device checks and prepare the review build.",
+        "week": 8
+      },
+      {
+        "date": "2026-11-29",
+        "title": "Final regular meetup and improvement planning",
+        "description": "Review the submitted prototype and prioritize voice, card interaction, reliability and privacy improvements before the presentation event.",
         "week": 8
       }
     ]
